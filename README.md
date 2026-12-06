@@ -2,6 +2,8 @@
 
 # 大萝卜 API · OpenAI 兼容模型中转站
 
+[Русский](https://github.com/ElilmA/daluobo-api-examples/blob/main/README.ru.md) · [中文](#大萝卜-api--openai-兼容模型中转站) · [Current models & prices](https://daluobo.cc.cd/pricing)
+
 大萝卜 API 是**独立的第三方 API 服务**，不是 OpenAI、DeepSeek 或其他模型厂商的官方余额，也不是 ChatGPT/Claude 订阅。一个站内 API Key 可调用当前已启用的模型；模型、价格和支持的接口可能调整，请以[实时价格页](https://daluobo.cc.cd/pricing)为准。
 
 [官网](https://daluobo.cc.cd) · [实时模型与价格](https://daluobo.cc.cd/pricing) · [可运行的 Python / Node.js / curl 示例](https://github.com/ElilmA/daluobo-api-examples) · [俄语接入指南](https://github.com/ElilmA/daluobo-api-examples/blob/main/README.ru.md)
